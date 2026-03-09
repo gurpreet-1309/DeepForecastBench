@@ -138,8 +138,7 @@ Citation
 
 If you use DeepForecastBench in academic research, please cite:
 
-DeepForecastBench: A Modular Reproducible Benchmarking Framework for Deep Learning-Based Time-Series Forecasting. (SoftwareX submission under preparation)
-
+DeepForecastBench: A Modular Reproducible Benchmarking Framework for Deep Learning-Based Time-Series Forecasting. 
 Availability
 
 Source code is publicly available at:
